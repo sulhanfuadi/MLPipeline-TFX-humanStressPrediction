@@ -1,0 +1,4 @@
+FROM tensorflow/serving
+
+COPY ./serving_model_dir/models/humanStress-prediction-model/1735715868 /models/humanStress-prediction-model/1735715868
+ENV MODEL_NAME=humanStress-prediction-model
